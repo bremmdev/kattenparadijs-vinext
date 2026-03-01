@@ -8,5 +8,6 @@ export const poppins = Poppins({
 
 export const dancing_script = Dancing_Script({
   subsets: ["latin"],
+  weight: ["400", "700"],
   display: "swap",
 });

@@ -45,5 +45,4 @@ module.exports = {
       },
     ],
   },
-  typedRoutes: true,
 };

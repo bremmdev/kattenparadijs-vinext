@@ -1,7 +1,7 @@
-import NorrisBanner from "@/public/norris_banner.webp";
-import DaantjeBanner from "@/public/daantje_banner.webp";
-import MoosBanner from "@/public/moos_banner.webp";
-import FlynnBanner from "@/public/flynn_banner.webp";
+import NorrisBanner from "/norris_banner.webp?url";
+import DaantjeBanner from "/daantje_banner.webp?url";
+import MoosBanner from "/moos_banner.webp?url";
+import FlynnBanner from "/flynn_banner.webp?url";
 import { type Cat } from "@/types/types";
 
 const banners = {

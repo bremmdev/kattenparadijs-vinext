@@ -4,10 +4,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "deploy:infra": "az deployment sub create --location westeurope --template-file infra/main.bicep --parameters infra/parameters-main.json",
     "build:index": "npx tsx --env-file .env.local search/build-index.ts",
     "create:index": "npx tsx --env-file .env.local search/create-index.ts",
-    "similar:images": "npx tsx --env-file .env.local search/similar-images.ts"
+    "similar:images": "npx tsx --env-file .env.local search/similar-images.ts",
+    "dev:vinext": "vite dev --port 3001",
+    "build:vinext": "vite build"
   },
   "dependencies": {
     "@sanity/webhook": "^4.0.0",
@@ -27,9 +28,14 @@
     "@types/probe-image-size": "^7.2.0",
     "@types/react": "^19.2.6",
     "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-rsc": "^0.5.21",
     "autoprefixer": "^10.4.7",
     "postcss": "^8.4.14",
+    "react-server-dom-webpack": "^19.2.4",
     "tailwindcss": "^4.0.8",
-    "typescript": "^5.8.2"
-  }
+    "typescript": "^5.8.2",
+    "vinext": "^0.0.16",
+    "vite": "^7.3.1"
+  },
+  "type": "module"
 }

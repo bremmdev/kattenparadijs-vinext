@@ -6,7 +6,7 @@ import type { Video } from "@/types/types";
 import { videoGroqQuery } from "@/utils/queries";
 
 export async function GET(request: NextRequest) {
-  const searchParams = request.nextUrl.searchParams;
+  const searchParams = new URL(request.url).searchParams;
   const page = Number(searchParams.get("page")) || 0;
 
   const query = videoGroqQuery({ page });

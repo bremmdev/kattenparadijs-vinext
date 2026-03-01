@@ -14,7 +14,7 @@ function getQueryFilter(cat?: string) {
 }
 
 export async function GET(request: NextRequest) {
-  const searchParams = request.nextUrl.searchParams;
+  const searchParams = new URL(request.url).searchParams;
   const page = Number(searchParams.get('page')) || 0;
   const cat = searchParams.get('cat') as string | undefined;
 
@@ -24,6 +24,7 @@ export async function GET(request: NextRequest) {
   const query = imageGroqQuery({ filter: queryFilter, page });
 
   const images: Array<ImageWithDimensions> = await sanityClient.fetch(query);
+
 
   return Response.json(images);
 }

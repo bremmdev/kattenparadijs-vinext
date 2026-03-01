@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Loading from "@/public/loading.svg";
+import { LoaderCircle } from "lucide-react";
 
 type Props = {
   width?: number;
@@ -9,7 +9,7 @@ type Props = {
 const Spinner = ({ width, height }: Props) => {
 
   return (
-    <Image src={Loading} className="animate-spin spinner" width={width || 24} height={height || 24} alt="" />
+    <LoaderCircle className="animate-spin spinner" width={width || 24} height={height || 24} />
   );
 };
 

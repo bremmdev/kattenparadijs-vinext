@@ -18,7 +18,7 @@ import { CatName } from "@/types/types";
 
 export async function generateMetadata({
   params,
-}: PageProps<"/[cat]">): Promise<Metadata> {
+}: { params: Promise<{ cat: string }> }): Promise<Metadata> {
   const awaitedParams = await params;
 
   const cat = awaitedParams?.cat as string;
@@ -51,7 +51,7 @@ export async function generateMetadata({
   };
 }
 
-export default async function CatDetailPage({ params }: PageProps<"/[cat]">) {
+export default async function CatDetailPage({ params }: { params: Promise<{ cat: string }> }) {
   const queryClient = new QueryClient();
   const awaitedParams = await params;
 

@@ -2,11 +2,11 @@ import Layout from "@/components/Layout/Layout";
 import Providers from "./providers";
 import "./globals.css";
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="nl">
       <head />
-      <body>
+      <body className="font-handwriting">
         <Providers>
           <Layout>{children}</Layout>
         </Providers>
